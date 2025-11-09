@@ -1,0 +1,93 @@
+
+/* This is the color and stlye of the message list page */
+
+
+/* liststyles.css - Dark theme styling for messageListDark.php */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, sans-serif;
+    background: #10111a;
+    color: #e5e7f2;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 20px;
+    color: #c4b5fd;
+}
+
+table {
+    width: 90%;
+    margin: 25px auto;
+    border-collapse: collapse;
+    background: #1b1e2b;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th,
+td {
+    padding: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 1rem;
+}
+
+th {
+    background: rgba(66, 51, 99, 0.5);
+    color: #ffffff;
+}
+
+tr td:first-child {
+    background: rgba(66, 51, 99, 0.5); /* Number column background */
+    color: #ffffff;
+    font-weight: bold;
+    text-align: center;
+}
+
+tr td:nth-child(2) {
+    background: rgba(66, 51, 99, 0.5); /* Post background same as number column */
+    color: #ffffff; /* Post text white */
+}
+
+tr:hover {
+    background: rgba(108, 89, 179, 0.2);
+}
+
+a {
+    color: #a855f7; /* purple link text (including Delete This Message) */
+    text-decoration: none;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #f472b6;
+}
+
+.actions {
+    width: 90%;
+    margin: 30px auto;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.btn {
+    padding: 10px 20px;
+    background: #2d1f47;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.btn:hover {
+    background: #3b2b5e;
+}
+
+.nomsg {
+    text-align: center;
+    margin-top: 50px;
+    color: #a5b4fc;
+    font-size: 1.2em;
+}

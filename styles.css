@@ -1,0 +1,101 @@
+
+/* This is the color and style of the Message Board posts & forms */
+
+
+/* ==== DARK THEME FORM STYLING ==== */
+
+
+body {
+	background: #0f0f17;
+	font-family: Verdana, Helvetica, sans-serif;
+	color: #e6e6ff;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	min-height: 100vh;
+}
+
+h1 {
+	margin-top: 40px;
+	font-size: 2rem;
+	color: #bda4ff;
+	text-shadow: 0 0 8px rgba(189, 164, 255, 0.6);
+}
+
+form {
+	background: #1a1a27;
+	padding: 30px;
+	border-radius: 12px;
+	box-shadow: 0 0 15px rgba(147, 112, 219, 0.4);
+	width: 420px;
+	display: flex;
+	flex-direction: column;
+	gap: 15px;
+}
+
+form label {
+	font-weight: bold;
+	margin-bottom: 5px;
+	color: #d5caff;
+}
+
+input[type="text"],
+textarea {
+	background: #2b2b3a;
+	border: 1px solid #6c5dd3;
+	border-radius: 6px;
+	color: #f6eaff;
+	padding: 10px;
+	width: 100%;
+	box-sizing: border-box;
+	font-size: 1rem;
+}
+
+input[type="text"]:focus,
+textarea:focus {
+	outline: none;
+	border-color: #b18fff;
+	box-shadow: 0 0 8px rgba(177, 143, 255, 0.7);
+}
+
+button {
+	padding: 10px;
+	border-radius: 6px;
+	border: none;
+	cursor: pointer;
+	font-size: 1rem;
+}
+
+button[name="reset"] {
+	background: #444054;
+	color: #e7dcff;
+}
+
+button[name="Post this Message"]:hover {
+	background: #5a5470;
+}
+
+button[name="Reset Form"] {
+	background: linear-gradient(135deg, #6c5dd3, #b18fff);
+	color: white;
+	font-weight: bold;
+}
+
+button[name="submit"]:hover {
+	opacity: 0.9;
+}
+
+/* link styling */
+a {
+	color: #9e8fff;
+	text-decoration: none;
+	font-size: 1.1rem;
+}
+
+a:hover {
+	text-shadow: 0 0 8px rgba(158, 143, 255, 0.7);
+}
+
+
